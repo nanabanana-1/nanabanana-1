@@ -143,7 +143,7 @@ Um projeto de to do list fofo e básico.
 
  <h3>🧠 Safe-School (Projeto de POO)</h3>
 
-Um sistema utilizando como base os conhecimentos de POO (programação orientada a objetos) adquiridos em aula e com auxílio de IA.
+Um sistema utilizando como base os conhecimentos de POO (programação orientada a objetos) adquiridos em aula.
 
 <br>
 <img src="https://img.shields.io/badge/IA-ff85b3?style=flat-square"/> 
